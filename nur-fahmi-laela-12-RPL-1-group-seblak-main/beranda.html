@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLUSHY STORE - Formulir Pembelian</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #D2B48C;
+            --secondary-color: #F5E8D0;
+            --accent-color: #8B4513;
+            --text-color: #5A3E2A;
+            --light-color: #FFF8E1;
+            --heart-color: #5A3E2A;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background-color: var(--primary-color);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo {
+            height: 60px;
+            margin-right: 15px;
+            transition: transform 0.3s;
+        }
+        
+        .logo:hover {
+            transform: rotate(-10deg);
+        }
+        
+        .store-name {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--accent-color);
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .tagline {
+            font-size: 12px;
+            color: var(--text-color);
+            display: block;
+            margin-top: -5px;
+            font-style: italic;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            padding: 8px 15px;
+            border-radius: 20px;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .nav-links a:hover {
+            background-color: var(--accent-color);
+            color: var(--light-color);
+            transform: translateY(-2px);
+        }
+        
+        .nav-icon {
+            font-size: 16px;
+        }
+        
+        .cart-icon {
+            position: relative;
+        }
+        
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: #ff4444;
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: var(--light-color);
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: var(--accent-color);
+            margin-bottom: 30px;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+        }
+        
+        .recommendations {
+            margin-top: 40px;
+        }
+        
+        .recommendations-header {
+            margin-bottom: 15px;
+            padding: 0 10px;
+        }
+        
+        .recommendations-title {
+            color: var(--accent-color);
+            font-size: 18px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .recommendations-grid {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+            scrollbar-width: none;
+        }
+        
+        .recommendations-grid::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .recommendation-item {
+            flex: 0 0 150px;
+            background-color: white;
+            border-radius: 8px;
+            padding: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        
+        .recommendation-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .recommendation-item img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+
+        .product-desc {
+            font-size: 12px;
+            text-align: center;
+            margin-top: 6px;
+            color: var(--text-color);
+        }
+        
+        .footer {
+            background-color: var(--primary-color);
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-color);
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-container">
+        <img src="capibara.png" alt="PLUSHY STORE Logo" class="logo">
+        <div>
+            <span class="store-name">CUTIE ACCESSORIES</span>
+            <span class="tagline">Cute toys for your comfort</span>
+        </div>
+    </div>
+    <nav class="nav-links">
+        <a href="#"><i class="fas fa-home nav-icon"></i> Home</a>
+        <a href="#"><i class="fas fa-list nav-icon"></i> Category</a>
+        <a href="#"><i class="fas fa-info-circle nav-icon"></i> Event</a>
+        <a href="#"><i class="fas fa-shopping-cart nav-icon cart-icon"></i><span class="cart-count">0</span>Pemesanan</a>
+    </nav>
+</header>
+
+<div class="container">
+    <p>Bayangin kamu lagi iseng jalan atau scroll, terus matamu berhenti di etalase penuh barang kecil yang warnanya cantik-cantik. Begitu lihat lebih dekat, ada gantungan kunci gemes yang kayaknya bakal cocok banget di tas kamu, jepit rambut manis yang bikin tampilan jadi beda, dan hiasan meja yang rasanya nggak mungkin kamu biarin sendirian di toko.</p>
+    <p>Di sini, setiap sudut punya kejutan—barang-barang mungil yang bukan cuma lucu dipandang, tapi juga bikin hati hangat pas dipakai. Kami pilih semuanya satu-satu, biar kamu pulang bukan cuma bawa barang, tapi juga bawa rasa senang.</p>
+    <p>Dan hati-hati… sekali mulai “cuma liat-liat”, biasanya ujung-ujungnya keranjang belanja udah penuh. Tapi nggak apa-apa kan, hal-hal kecil yang bikin bahagia itu memang layak dibawa pulang. 😉</p>
+</div>
+
+<div class="container recommendations">
+    <div class="recommendations-header">
+        <h3 class="recommendations-title">KAMU MUNGKIN SUKA</h3>
+    </div>
+    <div class="recommendations-grid">
+        <div class="recommendation-item">
+            <img src="https://storage.googleapis.com/a1aa/image/b4c968a4-4104-4ded-a033-df74c93fefa2.jpg" alt="Pastel Flower Keychains">
+            <p class="product-desc">Manis & lembut, gantungan kunci ini siap bikin tas kamu makin estetik. 🌸</p>
+        </div>
+        <div class="recommendation-item">
+            <img src="https://storage.googleapis.com/a1aa/image/2c0fd597-79e4-45d0-7143-70a187314070.jpg" alt="Colorful Cartoon Keychains">
+            <p class="product-desc">Warna-warni ceria yang bikin mood naik tiap lihat. 🎨</p>
+        </div>
+        <div class="recommendation-item">
+            <img src="https://storage.googleapis.com/a1aa/image/8925aa47-e962-4143-906f-b3fbc4fac724.jpg" alt="Furry Smiling Keychains">
+            <p class="product-desc">Bulu lembut + senyum manis, siap jadi teman setia kuncimu. 🐻</p>
+        </div>
+        <div class="recommendation-item">
+            <img src="https://storage.googleapis.com/a1aa/image/91a28581-f582-4dae-0497-8bcbb6a46ec2.jpg" alt="Star and Character Keychains">
+            <p class="product-desc">Bintang & karakter lucu yang selalu bikin hati hangat. ⭐</p>
+        </div>
+        <div class="recommendation-item">
+            <img src="https://storage.googleapis.com/a1aa/image/8338e09d-dc06-4c75-0e06-969c69915e88.jpg" alt="Brown Bear Sunglasses Keychains">
+            <p class="product-desc">Beruang kece pake kacamata, vibes-nya auto keren! 😎</p>
+        </div>
+        <div class="recommendation-item">
+            <img src="https://storage.googleapis.com/a1aa/image/9c9fc691-23da-430e-17df-da3018828004.jpg" alt="Christmas Theme Keychains">
+            <p class="product-desc">Sentuhan Natal yang bikin tas kamu penuh nuansa hangat. 🎄</p>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <p>&copy; 2023 PLUSHY STORE. All rights reserved.</p>
+    <p>Cute toys for your comfort and happiness</p>
+</footer>
+
+</body>
+</html>

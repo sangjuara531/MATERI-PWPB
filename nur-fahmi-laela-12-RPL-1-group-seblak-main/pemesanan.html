@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Pernak-Pernik Lucu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f3ec;
+            color: #5a3d2b;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #d2b48c;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            border-bottom: 5px solid #c4a484;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        .deskripsi {
+            background-color: #fffaf4;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .deskripsi p {
+            line-height: 1.6;
+        }
+        .form-container {
+            background-color: #fffaf4;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #8B4513;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 15px;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #d2b48c;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        button {
+            background-color: #8B4513;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #6B2D00;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>✨ Sweet Trinkets & Co. ✨</h1>
+</header>
+
+<div class="container">
+
+    <!-- Deskripsi Toko -->
+    <div class="deskripsi">
+        <p>
+            Pernah nggak sih, lagi jalan-jalan terus nemu benda kecil yang langsung bikin senyum tanpa alasan? 
+            Nah, di Sweet Trinkets & Co., kami percaya kalau kebahagiaan bisa datang dari hal-hal kecil—entah itu gantungan kunci bentuk roti, cermin mini lucu, 
+            atau stiker-stiker gemes yang bikin laptop kamu tambah estetik. 
+            Semua koleksi di sini kami pilih dengan penuh cinta, biar kamu nggak cuma beli barang, tapi juga bawa pulang cerita.  
+            Siap buat nyari teman kecil yang bakal nemenin hari-harimu? Selamat berburu pernak-pernik manis di sini!
+        </p>
+    </div>
+
+    <!-- Form Pemesanan -->
+    <div class="form-container">
+        <h2>Formulir Pemesanan Produk</h2>
+        <form action="#" method="post">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="alamat">Alamat</label>
+            <textarea id="alamat" name="alamat" rows="3" required></textarea>
+
+            <label for="telepon">Nomor Telepon</label>
+            <input type="tel" id="telepon" name="telepon" required>
+
+            <label for="produk">Nama Produk</label>
+            <input type="text" id="produk" name="produk" required>
+
+            <label for="jumlah">Jumlah Produk</label>
+            <input type="number" id="jumlah" name="jumlah" min="1" required>
+
+            <label for="pengiriman">Metode Pengiriman</label>
+            <select id="pengiriman" name="pengiriman" required>
+                <option value="">-- Pilih Pengiriman --</option>
+                <option value="anteraja">Anteraja Economy</option>
+                <option value="sicepat">SiCepat HALU</option>
+                <option value="jnt">JNT</option>
+                <option value="jne">JNE</option>
+            </select>
+
+            <button type="submit">Pesan Sekarang</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
